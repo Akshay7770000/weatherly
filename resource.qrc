@@ -1,0 +1,19 @@
+<RCC>
+  <qresource prefix="images">
+    <file>atmosphere.png</file>
+    <file>clouds.png</file>
+    <file>drizzle.png</file>
+    <file>rain.png</file>
+    <file>snow.png</file>
+    <file>thunderstorm_img.png</file>
+    <file>thunderstorm_img.png</file>
+    <file>temperature.png</file>
+    <file>sunrise.png</file>
+    <file>sunset.png</file>
+    <file>clear_weatherimg.png</file>
+    <file>clear_weatherimg1.png</file>
+    <file>location.png</file>
+    <file>homescreenback.png</file>
+    <file>backgroundimage.png</file>
+  </qresource>
+</RCC>
